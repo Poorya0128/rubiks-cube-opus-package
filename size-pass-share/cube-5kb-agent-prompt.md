@@ -1,5 +1,13 @@
 # TASK: Shrink a Rubik's Cube solver below 3,000 bytes — lossless, same speed
 
+> **SPEED IS THE TOP PRIORITY.** The bounty deadline is **2026-12-02T12:00:00Z** — hours away,
+> not days. Work as fast as physically possible. **Split the work across parallel sub-agents**
+> if your harness supports it: e.g. one agent on table-generation/derivation tricks, one on
+> encoding/packing, one on speed recovery (short-circuit paths), one running verification
+> continuously. Do not serialize what can run in parallel. Deliver the smallest VERIFIED
+> version you have at any moment — a verified 4,000 B now beats a theoretical 2,500 B after
+> the deadline. Report progress early and often.
+
 You are given a working Rubik's Cube solver entry for the make.fun bounty
 `rubiks-cube-solver-01-run-20261129` (deadline **2026-12-02T12:00:00Z** — hard, today).
 Your job: make it SMALLER. Target: **size_bytes < 3,000** (currently ~5,368–6,218 B packed).
